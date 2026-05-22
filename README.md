@@ -1,2 +1,2 @@
-# hermes-agent-resources
+# bruce-agent-resources
 Utilities and configuration resources
